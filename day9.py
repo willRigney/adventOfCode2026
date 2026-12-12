@@ -1,4 +1,4 @@
-with open("adventofcode/day9.txt", "r", encoding="utf-8") as file:
+with open("day9.txt", "r", encoding="utf-8") as file:
     lines = [list(line.strip()) for line in file]
 
 changes = 1
